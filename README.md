@@ -9,7 +9,7 @@ Instead of generic career advice, PATHLY analyzes a student's current skills and
 ## Live Links & Demo
 
 - **3-Minute Demo Video (Google Drive):** `[PASTE YOUR SHAREABLE GOOGLE DRIVE LINK HERE]`
-- **Live Deployed App (Vercel):** `[PASTE YOUR VERCEL URL HERE]`
+- **Live Deployed App (Vercel):** `https://pathlycareer-ai.vercel.app/`
 
 ---
 
